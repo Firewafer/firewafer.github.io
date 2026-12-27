@@ -1,0 +1,25 @@
+# VIPER RUN: Snake Survival
+
+> VIPER RUN is an Android offline snake survival arcade game developed by Firewafer in Godot. Players collect food, avoid obstacles, and evade mongoose hunters that get smarter every 17 seconds.
+
+## Official information
+
+- [Official game website](https://firewafer.github.io/): Game overview, features, screenshots, arenas, snakes and protections.
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.firewafer.viperrun): Official app download; Android package com.firewafer.viperrun.
+- [Survival guide](https://firewafer.github.io/guide.html): Gameplay instructions, arena and snake comparisons, and practical tips.
+- [Privacy and user data policy](https://firewafer.github.io/ViperRunPrivacyPolicy/): Data practices including analytics, ads, Google Play Games, notifications and user controls.
+
+## Game facts
+
+- Developer: Firewafer
+- Genre: Arcade / snake survival
+- Platform: Android
+- Core gameplay: Offline; ads, cloud sync and feedback require online connectivity.
+- Five playable arenas: Moonfen Marsh, Golden Dunes, Emerald Jungle, Frostbite Valley and Crimson Ruins.
+- Mongoose hunters evolve every 17 seconds.
+- Choose different snakes and equip up to two protections.
+- Collect food, complete achievements and missions, and chase high scores.
+- Optional rewarded ads can earn Viper Coins.
+- Google Play Games cloud save is supported when signed in and online.
+
+Support: firewafer@gmail.com
