@@ -4,6 +4,12 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
+User-agent: Google-adstxt
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
 User-agent: OAI-SearchBot
 Allow: /
 
